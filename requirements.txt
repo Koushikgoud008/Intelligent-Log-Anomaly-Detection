@@ -1,0 +1,15 @@
+# API & Backend
+fastapi
+uvicorn
+python-dotenv
+supabase
+pydantic
+
+# Log Generation & Automation
+requests
+apscheduler
+
+# Data & ML (Needed for later phases but good to have now)
+pandas
+numpy
+scikit-learn
